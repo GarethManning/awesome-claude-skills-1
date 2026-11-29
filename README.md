@@ -218,6 +218,10 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
 - [threat-hunting-with-sigma-rules](https://github.com/jthack/threat-hunting-with-sigma-rules-skill) - Use Sigma detection rules to hunt for threats and analyze security events.
 
+### Education & Teaching
+
+- [educator-toolkit (Education Agent Skills)](https://github.com/GarethManning/education-agent-skills/tree/main/plugins/educator-toolkit) - Evidence-based teaching, curriculum design, rubric authoring, UDL barrier audits, EAL scaffolds, primary-source history, and Mayer/UDL classroom slides & printable graphic organisers — 152 research-grounded educator skills packaged behind 8 lightweight specialty routers (~520 tokens). *By [@GarethManning](https://github.com/GarethManning)*
+
 ### Assistive Technology
 
 - [ASD-AuDHD-PAI-Skills](https://github.com/emory/ASD-AuDHD-PAI-Skills) - New collection, first skill [pda-reframing](https://github.com/emory/ASD-AuDHD-PAI-Skills/blob/main/Skills/pda-reframing/SKILL.md) can reframe requests or decisions to defeat Persistent Demand Avoidance flavors of autism spectrum disorders, or people with ADHD that struggle to Start tasks and need help aligning with a task.
